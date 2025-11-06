@@ -1,0 +1,9 @@
+DNN Model (ANN_batch_4) Hyperparameter Optimization Results (Optuna)
+Generated on: 2025-09-10 17:47:14
+Full dataset shape: X=(270, 13), Y=(270, 1)
+Model architecture: 4 hidden layers with BatchNorm and ReLU activation
+Optimization method: 5-Fold Cross Validation with 1000 epochs per fold
+Number of trials: 100
+
+ANN_batch_4 Best Parameters: {'hidden_size1': 51, 'hidden_size2': 14, 'hidden_size3': 61, 'hidden_size4': 74, 'lr': 0.012546134781248865, 'batch_size': 16}
+ANN_batch_4 Best R²: 0.852482

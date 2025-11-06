@@ -1,0 +1,20 @@
+ML Model Hyperparameter Optimization Results
+Generated on: 2025-09-10 09:06:34
+Full dataset shape: X=(270, 13), Y=(270, 1)
+5-fold Cross Validation used
+
+1. SVR Best Parameters: {'C': 5000, 'degree': 1, 'epsilon': 0.01, 'gamma': 0.01, 'kernel': 'rbf'}
+SVR Best Score: 0.849949
+
+2. Random Forest Best Parameters: {'max_depth': 10, 'max_features': 'auto', 'n_estimators': 100}
+Random Forest Best Score: 0.768194
+
+3. XGBoost Best Parameters: {'learning_rate': 0.5, 'max_depth': 1, 'n_estimators': 1500, 'objective': 'reg:squarederror'}
+XGBoost Best Score: 0.847242
+
+4. KNN Best Parameters: {'algorithm': 'auto', 'n_neighbors': 3, 'p': 1, 'weights': 'distance'}
+KNN Best Score: 0.710385
+
+5. Decision Tree Best Parameters: {'max_depth': 10, 'max_features': 'sqrt', 'min_samples_leaf': 1, 'min_samples_split': 5}
+Decision Tree Best Score: 0.594836
+
